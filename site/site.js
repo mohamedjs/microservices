@@ -99,7 +99,7 @@ const WORK = [
   { cat: "ai", name: "Automation Workflows", img: ["automation-cover", "automation-whatsapp"], url: "", stack: "n8n · Evolution API · OpenAI · Telegram · Meta Graph API · Notion",
     ar: ["وكلاء AI وأتمتة للبيزنس", "workflows على n8n بترد على رسايل وتعليقات فيسبوك وإنستجرام، وبتدير CRM على واتساب، وبتنظم المواعيد والمهام لوحدها."],
     en: ["AI agents & business automation", "n8n workflows that answer Facebook and Instagram messages and comments, run a WhatsApp CRM, and schedule meetings and tasks on their own."] },
-  { cat: "ai", name: "Lura", img: ["lura-cover", "lura-dashboard-ar"], url: "https://mohamedjs.github.io/lura/", stack: "Python · Gemini · Claude · ElevenLabs · MCP",
+  { cat: "ai", name: "Lura", img: ["lura-cover", "lura-dashboard-ar"], url: "https://mohamedjs.github.io/lura-landing/", stack: "Python · Gemini · Claude · ElevenLabs · MCP",
     ar: ["مساعد صوتي للكمبيوتر (مفتوح المصدر)", "تقول «لورا» وتتكلم بالمصري أو الإنجليزي، فترد بصوت وتنفذ: تفتح البرامج والمواقع، تدور على الملفات، وتشغّل أي MCP connector. على ويندوز وماك ولينكس."],
     en: ["Voice assistant for your computer (open source)", "Say \"Lura\" and talk in Egyptian Arabic or English; she answers out loud and acts: opens apps and sites, finds files, runs any MCP connector. Windows, macOS and Linux."] },
   { cat: "web", name: "MindSpace", img: ["mindspace-cover", "mindspace-claude-mcp"], url: "https://mohamedjs.github.io/mindspace/", stack: "TypeScript · Fastify · Next.js · PostgreSQL · Redis · MCP",
